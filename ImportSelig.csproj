@@ -1,8 +1,8 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFrameworks>net8.0;net48</TargetFrameworks>
     <EnableDynamicLoading>true</EnableDynamicLoading>
-    <RhinoCommonVersion>9.0.26300.9401</RhinoCommonVersion>
+    <RhinoCommonVersion>9.1.26315.13001</RhinoCommonVersion>
     <Version>$(RhinoCommonVersion)</Version>
     <Title>ImportSelig</Title>
     <Description>Import Selig Airfoil Data plug-in for Rhinoceros®</Description>

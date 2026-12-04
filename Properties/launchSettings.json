@@ -1,9 +1,17 @@
 {
   "profiles": {
-    "Rhino 9 (net10.0)": {
+    "Rhino 9 - netcore": {
       "commandName": "Executable",
       "executablePath": "C:\\Program Files\\Rhino 9\\System\\Rhino.exe",
-      "commandLineArgs": "/netcore-10",
+      "commandLineArgs": "/netcore",
+      "environmentVariables": {
+        "RHINO_PACKAGE_DIRS": "$(ProjectDir)$(OutputPath)\\"
+      }
+    },
+    "Rhino 9 - netfx": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Rhino 9\\System\\Rhino.exe",
+      "commandLineArgs": "/netfx",
       "environmentVariables": {
         "RHINO_PACKAGE_DIRS": "$(ProjectDir)$(OutputPath)\\"
       }
